@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Bookstore</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Merriweather:wght@700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="shop.css">
+
+</head>
+
+<body>
+
+    <!--
+    Error 1: shop.html line 7 - stylesheets corrected to stylesheet.
+    Error 2: shop.html line 10 - style block moved from body.
+    Error 3: shop.html line 18 - incorrect inline CSS syntax corrected.
+    Error 4: shop.html line 20 - table id product changed to products.
+    Error 5: shop.html line 26 - table structure improved with thead and tbody.
+    Error 6: shop.html line 27 - footer moved after main.
+    Error 7: shop.css line 2 - Robotto corrected to Roboto.
+    Error 8: shop.css line 4 - no repeat corrected to no-repeat.
+    Error 9: shop.css line 5 - bacground-position corrected.
+    Error 10: shop.css line 18 - display inline corrected to block.
+    Error 11: shop.css line 23 - li:a:hover corrected to li a:hover.
+    Error 12: shop.css line 27 - collapsed corrected to collapse.
+    Error 13: shop.css line 34 - nth-child(2) corrected to nth-child(even).
+    Error 14: shop.css line 37 - hovered corrected to hover.
+    Error 15: shop.css line 45 - missing semicolon added.
+    -->
+
+    <header class="site-header" id="home">
+
+        <h1>Campus Bookstore</h1>
+
+        <p>Textbooks, stationery and more for every student.</p>
+
+    </header>
+
+    <nav aria-label="Main navigation">
+
+        <ul class="nav-list">
+
+            <li><a class="active" href="#home">Home</a></li>
+
+            <li><a href="#books">Books</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <main>
+
+        <section class="intro" id="books">
+
+            <h2>Student Essentials</h2>
+
+            <p>
+                Find useful textbooks, stationery and gadgets for your classes.
+                Browse the items below and choose what you need for the semester.
+            </p>
+
+        </section>
+
+        <section>
+
+            <h2>Available Products</h2>
+
+            <div class="table-wrap">
+
+                <table id="products">
+
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Category</th>
+                            <th>Price (RM)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Web Design Basics</td>
+                            <td>Textbook</td>
+                            <td class="price">45.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>A4 Notebook</td>
+                            <td>Stationery</td>
+                            <td class="price">6.50</td>
+                        </tr>
+
+                        <tr>
+                            <td>USB Drive 32GB</td>
+                            <td>Gadget</td>
+                            <td class="price">25.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Highlighter Set</td>
+                            <td>Stationery</td>
+                            <td class="price">9.90</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="contact">
+
+        <p>
+            &copy; 2026 Campus Bookstore ·
+            Contact: bookstore@campus.edu.my
+        </p>
+
+    </footer>
+
+</body>
+</html>

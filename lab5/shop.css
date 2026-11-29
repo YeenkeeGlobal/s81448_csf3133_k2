@@ -1,0 +1,158 @@
+
+/* 1. Global page styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f7f7f7;
+    background-image: url("paper.gif");
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-size: 220px auto;
+    color: #333;
+}
+
+/* 2. Header and typography */
+.site-header {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.52),
+        rgba(0, 0, 0, 0.52)
+    ), url("books.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 48px 18px;
+}
+
+.site-header h1 {
+    color: white;
+    font-family: 'Merriweather', serif;
+    margin: 0 0 10px;
+}
+
+.site-header p,
+main p {
+    line-height: 1.6;
+}
+
+.site-header p {
+    margin: 0;
+}
+
+/* 3. Navigation bar */
+nav {
+    background-color: #333;
+    overflow: hidden;
+}
+
+.nav-list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.nav-list li {
+    float: left;
+}
+
+.nav-list a {
+    display: block;
+    color: white;
+    padding: 14px 18px;
+    text-decoration: none;
+}
+
+.nav-list a:hover {
+    background-color: #111;
+}
+
+.nav-list a.active {
+    background-color: #04AA6D;
+}
+
+/* 4. Main content */
+main {
+    width: 90%;
+    max-width: 960px;
+    margin: 28px auto;
+    min-height: 340px;
+}
+
+h2 {
+    color: #1B4F72;
+    font-family: 'Merriweather', serif;
+    font-size: 20px;
+}
+
+main p {
+    line-height: 1.6;
+}
+
+/* 5. Product table */
+.table-wrap {
+    overflow-x: auto;
+}
+
+#products {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+}
+
+#products td,
+#products th {
+    border: 1px solid #ddd;
+    padding: 10px 12px;
+}
+
+#products th {
+    background-color: #1B4F72;
+    color: white;
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+#products tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+#products tbody tr:hover {
+    background-color: #ddd;
+}
+
+#products .price {
+    text-align: right;
+}
+
+/* 6. Footer */
+footer {
+    background-color: #EFEFEF;
+    color: #333;
+    text-align: center;
+    padding: 14px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* 7. Responsive layout */
+@media (max-width: 600px) {
+
+    .nav-list li {
+        float: none;
+        display: inline-block;
+    }
+
+    main {
+        width: 92%;
+    }
+}

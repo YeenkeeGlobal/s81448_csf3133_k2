@@ -1,0 +1,156 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #FBF7F0;
+    color: #2C2C2C;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+}
+
+/* 1. Header with background image */
+.hero {
+    background-image: url("header-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+    padding: 76px 20px 62px;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.55);
+}
+
+.hero h1 {
+    margin: 0 0 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(28px, 5vw, 42px);
+}
+
+.hero p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* 2. Navigation bar */
+nav {
+    background-color: #2C2C2C;
+    overflow: hidden;
+}
+
+.nav-list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.nav-list li {
+    float: left;
+}
+
+.nav-list a {
+    display: block;
+    color: white;
+    padding: 14px 18px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.nav-list a:hover {
+    background-color: #111;
+}
+
+.nav-list a.active {
+    background-color: #E67E22;
+}
+
+/* 3. Main content */
+main {
+    width: 90%;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 18px 0 28px;
+}
+
+section p {
+    text-align: justify;
+    line-height: 1.75;
+    margin: 12px 0;
+}
+
+/* 4. Table styling */
+.table-wrap {
+    overflow-x: auto;
+    border: 2px solid #E67E22;
+    padding: 4px;
+    background: white;
+}
+
+#festival-menu {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+#festival-menu th,
+#festival-menu td {
+    border: 1px solid #ddd;
+    padding: 11px 12px;
+    text-align: left;
+}
+
+#festival-menu th {
+    background-color: #E67E22;
+    color: white;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+#festival-menu tbody tr:nth-child(even) {
+    background-color: #FDEBD0;
+}
+
+#festival-menu tbody tr:hover {
+    background-color: #EFE6D8;
+}
+
+#festival-menu .price {
+    text-align: right;
+}
+
+/* 5. Footer */
+footer {
+    background-color: #EFE6D8;
+    color: #333;
+    text-align: center;
+    padding: 12px 16px;
+    font-size: 12px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 58px 14px 48px;
+    }
+
+    .nav-list li {
+        float: none;
+        display: inline-block;
+    }
+
+    .nav-list a {
+        padding: 12px 13px;
+    }
+
+    main {
+        width: 92%;
+    }
+}
