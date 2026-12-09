@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 7 - Personal Tech Portfolio</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome untuk Social Media Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 3. SIDE NAVIGATION -->
+    <nav class="sidenav">
+        <a href="#home"><i class="fas fa-home"></i> Home</a>
+        <a href="#gallery"><i class="fas fa-images"></i> Slideshow</a>
+        <a href="#profile"><i class="fas fa-user"></i> Profile</a>
+        <a href="#skills"><i class="fas fa-tasks"></i> Progress</a>
+        <a href="#faq"><i class="fas fa-question-circle"></i> FAQ</a>
+        <a href="#login"><i class="fas fa-sign-in-alt"></i> Login</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <!-- 1. TRANSPARENT IMAGE TEXT (Hero Section) -->
+        <section id="home" class="hero-section">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1350&q=80" alt="Coding Workspace" class="hero-bg">
+            <div class="transparent-text-box">
+                <h1>Welcome to My Digital Space</h1>
+                <p>Building Creative, Responsive & Interactive Web Experiences</p>
+            </div>
+        </section>
+
+        <!-- 4. AUTOMATIC SLIDESHOW -->
+        <section id="gallery" class="section-container">
+            <h2>Featured Projects Slideshow</h2>
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80" alt="Web Design">
+                    <div class="slide-caption">Project 1: Responsive Web Architecture</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80" alt="App Development">
+                    <div class="slide-caption">Project 2: Full-Stack JavaScript Application</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80" alt="UI/UX Design">
+                    <div class="slide-caption">Project 3: Interactive Data Dashboard</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PROFILE CARD -->
+        <section id="profile" class="section-container">
+            <h2>Developer Profile</h2>
+            <div class="profile-card">
+                <img src="images.jpg" alt="Profile Picture" class="profile-img">
+                <h3>Danish Ruzali</h3>
+                <p class="profile-title">Front-End Web Developer & UI Designer</p>
+                <p class="profile-desc">Passionate about crafting clean code, modern layouts, and seamless user interactions using HTML, CSS, and JavaScript.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. PROGRESS BAR -->
+        <section id="skills" class="section-container">
+            <h2>Project & Skill Completion</h2>
+            <div class="progress-wrapper">
+                <p>HTML5 & Semantic Structure (95%)</p>
+                <div class="progress-bg">
+                    <div class="progress-fill" data-target="95%">0%</div>
+                </div>
+
+                <p>CSS3 & Responsive Design (88%)</p>
+                <div class="progress-bg">
+                    <div class="progress-fill" data-target="88%">0%</div>
+                </div>
+
+                <p>JavaScript Interactivity (80%)</p>
+                <div class="progress-bg">
+                    <div class="progress-fill" data-target="80%">0%</div>
+                </div>
+
+                <button id="animateProgressBtn" class="btn-primary">Animate Progress</button>
+            </div>
+        </section>
+
+        <!-- 7. COLLAPSIBLE SECTION -->
+        <section id="faq" class="section-container">
+            <h2>Frequently Asked Questions</h2>
+            
+            <button class="collapsible">What technologies were used to build this homepage?</button>
+            <div class="collapsible-content">
+                <p>This webpage is built purely with semantic HTML5, external CSS3 (Flexbox & positioning), and Vanilla JavaScript without heavy frameworks.</p>
+            </div>
+
+            <button class="collapsible">Is this website mobile-friendly?</button>
+            <div class="collapsible-content">
+                <p>Yes! Media queries and responsive units ensure that the navigation, hero banner, cards, and forms adapt smoothly to smaller screens.</p>
+            </div>
+
+            <button class="collapsible">How can I collaborate on a project?</button>
+            <div class="collapsible-content">
+                <p>You can log in through the portal below or connect via the social media links on my profile card.</p>
+            </div>
+        </section>
+
+        <!-- 2. FORM ON IMAGE -->
+        <section id="login" class="form-bg-section">
+            <form class="form-container" onsubmit="handleLogin(event)">
+                <h2>Member Portal Login</h2>
+                
+                <label for="email"><b>Email</b></label>
+                <input type="email" placeholder="Enter Email" name="email" required>
+
+                <label for="psw"><b>Password</b></label>
+                <input type="password" placeholder="Enter Password" name="psw" required>
+
+                <button type="submit" class="btn-submit">Login</button>
+            </form>
+        </section>
+
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

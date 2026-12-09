@@ -1,0 +1,355 @@
+/* Global Reset & Smooth Scrolling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* 3. SIDE NAVIGATION */
+.sidenav {
+    height: 100%;
+    width: 200px;
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    background-color: #1e293b;
+    padding-top: 30px;
+    transition: 0.3s;
+}
+
+.sidenav a {
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #cbd5e1;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidenav a i {
+    margin-right: 10px;
+    width: 20px;
+}
+
+.sidenav a:hover {
+    background-color: #334155;
+    color: #38bdf8;
+    padding-left: 32px;
+}
+
+/* Main Content Offset for Side Nav */
+.main-content {
+    margin-left: 200px;
+}
+
+.section-container {
+    padding: 60px 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #1e293b;
+}
+
+/* 1. TRANSPARENT IMAGE TEXT */
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+
+.hero-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.transparent-text-box {
+    position: absolute;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.65); /* Transparent overlay */
+    color: #ffffff;
+    width: 100%;
+    padding: 40px;
+    text-align: center;
+}
+
+.transparent-text-box h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* 4. AUTOMATIC SLIDESHOW */
+.slideshow-container {
+    position: relative;
+    max-width: 800px;
+    margin: auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.mySlides {
+    display: none;
+    position: relative;
+}
+
+.mySlides img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    vertical-align: middle;
+}
+
+.slide-caption {
+    background: rgba(30, 41, 59, 0.85);
+    color: #fff;
+    font-size: 16px;
+    padding: 15px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.fade {
+    animation: fadeEffect 1.2s;
+}
+
+@keyframes fadeEffect {
+    from {opacity: 0.4}
+    to {opacity: 1}
+}
+
+/* 5. PROFILE CARD */
+.profile-card {
+    background: #fff;
+    max-width: 380px;
+    margin: auto;
+    text-align: center;
+    border-radius: 12px;
+    padding: 30px 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #38bdf8;
+    margin-bottom: 15px;
+}
+
+.profile-title {
+    color: #64748b;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 5px 0 15px;
+}
+
+.profile-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #475569;
+    margin-bottom: 20px;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin: 0 10px;
+    font-size: 22px;
+    color: #1e293b;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #0284c7;
+    transform: translateY(-3px);
+}
+
+/* 6. PROGRESS BAR */
+.progress-wrapper {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.progress-wrapper p {
+    margin: 15px 0 8px;
+    font-weight: 600;
+}
+
+.progress-bg {
+    width: 100%;
+    background-color: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 24px;
+    background-color: #0284c7;
+    text-align: right;
+    padding-right: 12px;
+    line-height: 24px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: width 1.5s ease-in-out;
+}
+
+.btn-primary {
+    margin-top: 25px;
+    padding: 10px 20px;
+    background-color: #1e293b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn-primary:hover {
+    background-color: #334155;
+}
+
+/* 7. COLLAPSIBLE SECTION */
+.collapsible {
+    background-color: #1e293b;
+    color: white;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 16px;
+    border-radius: 6px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.collapsible:hover, .collapsible.active {
+    background-color: #0284c7;
+}
+
+.collapsible::after {
+    content: '\002B'; /* Simbol + */
+    font-weight: bold;
+    float: right;
+}
+
+.collapsible.active::after {
+    content: "\2212"; /* Simbol - */
+}
+
+.collapsible-content {
+    padding: 0 18px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    background-color: #ffffff;
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.collapsible-content p {
+    padding: 15px 0;
+    line-height: 1.5;
+}
+
+/* 2. FORM ON IMAGE */
+.form-bg-section {
+    background-image: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1350&q=80");
+    min-height: 450px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 40px;
+}
+
+.form-container {
+    max-width: 350px;
+    width: 100%;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.form-container h2 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.form-container input[type=email],
+.form-container input[type=password] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: #f8fafc;
+}
+
+.btn-submit {
+    background-color: #0284c7;
+    color: white;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn-submit:hover {
+    background-color: #0369a1;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .sidenav {
+        width: 100%;
+        height: auto;
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding-top: 0;
+    }
+    .sidenav a {
+        padding: 12px 15px;
+    }
+    .main-content {
+        margin-left: 0;
+    }
+    .form-bg-section {
+        justify-content: center;
+    }
+}
