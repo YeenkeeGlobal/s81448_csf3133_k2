@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+    <script src="lab7_ExerA.js" defer></script>
+</head>
+<body>
+
+    <!-- ERROR IDENTIFICATION
+    1. Banner title was not positioned over the banner image.
+    2. Banner title background was not transparent.
+    3. Slideshow did not change images automatically.
+    4. Slideshow image selection or timing was incorrect.
+    5. Join as Volunteer button had no working click handler.
+    6. Volunteer progress was not updated when Join was clicked.
+    7. FAQ answers could not be opened due to incorrect toggle logic.
+    8. FAQ panel display operation was incomplete or incorrect.
+    9. Fixed side navigation was missing.
+    10. CSS and JavaScript needed external files.
+    -->
+
+    <!-- Side Navigation -->
+    <nav class="side-nav">
+        <a href="#home">Home</a>
+        <a href="#activities">Activities</a>
+        <a href="#progress">Progress</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <main class="page-content">
+
+        <!-- Banner Section -->
+        <header class="hero" id="home">
+            <img src="4.jpg" alt="Students cleaning the beach" class="hero-image">
+
+            <div class="hero-title">
+                <h1>EcoKampus Volunteer Day</h1>
+                <p>Small actions, cleaner beaches, greener communities.</p>
+            </div>
+        </header>
+
+        <!-- Slideshow Section -->
+        <section class="section" id="activities">
+            <h2>Our Volunteer Activities</h2>
+
+            <div class="slideshow">
+                <img class="slide active" src="1.jpg" alt="Beach clean-up">
+                <img class="slide" src="2.jpg" alt="Tree planting">
+                <img class="slide" src="3.jpg" alt="Recycling booth">
+            </div>
+
+            <p class="slide-caption" id="slide-caption">
+                Beach clean-up
+            </p>
+        </section>
+
+        <!-- Progress Bar Section -->
+        <section class="section" id="progress">
+            <h2>Volunteer Registration Progress</h2>
+
+            <p id="progress-text">
+                0% registered (0 of 10 volunteers)
+            </p>
+
+            <div class="progress-track"
+                 role="progressbar"
+                 aria-valuemin="0"
+                 aria-valuemax="100"
+                 aria-valuenow="0"
+                 id="progress-track">
+
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+
+            <p id="full-message" hidden>
+                Registration full!
+            </p>
+
+            <div class="button-group">
+                <button type="button" id="join-button">
+                    Join as Volunteer
+                </button>
+
+                <button type="button" id="reset-button" class="secondary-button">
+                    Reset
+                </button>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section" id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question" aria-expanded="false">
+                    Who can join?
+                </button>
+
+                <div class="faq-answer" hidden>
+                    <p>All UMT students are welcome.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question" aria-expanded="false">
+                    What should I bring?
+                </button>
+
+                <div class="faq-answer" hidden>
+                    <p>Please bring a reusable water bottle, a hat and suitable outdoor clothing. Gloves and cleaning equipment will be provided.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button type="button" class="faq-question" aria-expanded="false">
+                    How do I register?
+                </button>
+
+                <div class="faq-answer" hidden>
+                    <p>Click the Join as Volunteer button in the registration progress section.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 EcoKampus Volunteer Day</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

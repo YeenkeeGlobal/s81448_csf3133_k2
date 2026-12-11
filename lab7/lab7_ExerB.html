@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+
+    <link rel="stylesheet" href="lab7_ExerB.css">
+    <script src="lab7_ExerB.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="side-nav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <main class="page-content">
+
+        <!-- Banner with Semi-transparent Text Overlay -->
+        <header class="hero" id="about">
+            <img src="banner.jpg" alt="KampusFit fitness activities">
+
+            <div class="hero-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Stronger Together, Healthier Forever!</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section class="section">
+            <h2>About KampusFit</h2>
+
+            <p>
+                KampusFit Club is a student fitness community that
+                encourages students to stay active, healthy and confident.
+                We organise fitness activities, group workouts and
+                sports programmes for all students.
+            </p>
+        </section>
+
+        <!-- Coach Profile Card -->
+        <section class="section" id="coach">
+            <h2>Meet Our Coach</h2>
+
+            <div class="profile-card">
+
+                <img src="coach.jpg" alt="Fitness Coach" class="profile-image">
+
+                <h3>Danish Ruzali</h3>
+
+                <h4>Professional Fitness Coach</h4>
+
+                <p>
+                    Danish is a passionate fitness coach who helps students
+                    achieve their fitness goals through training,
+                    motivation and healthy lifestyle habits.
+                </p>
+
+                <!-- Social Media Links -->
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </div>
+
+                <a href="#join" class="contact-button">Contact</a>
+
+            </div>
+        </section>
+
+        <!-- Join Section with Form on Background Image -->
+        <section class="join-section" id="join">
+
+            <div class="form-container">
+
+                <h2>Join KampusFit Club</h2>
+
+                <p>Complete the form below to become a member!</p>
+
+                <!-- Form Completion Progress -->
+                <div class="progress-section">
+
+                    <p id="progress-text">0% Completed</p>
+
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+
+                    <p id="success-message" hidden>
+                        Ready to submit!
+                    </p>
+
+                </div>
+
+                <!-- Membership Form -->
+                <form id="membership-form">
+
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your full name" required>
+
+                    <label for="email">E-mail Address</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your e-mail" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="Enter your phone number" required>
+
+                    <label for="activity">Preferred Activity</label>
+
+                    <select id="activity" name="activity" required>
+                        <option value="" disabled selected>
+                            Select an activity
+                        </option>
+                        <option value="Gym Training">Gym Training</option>
+                        <option value="Yoga">Yoga</option>
+                        <option value="Running">Running</option>
+                        <option value="Swimming">Swimming</option>
+                    </select>
+
+                    <button type="submit">Submit Registration</button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 KampusFit Club. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

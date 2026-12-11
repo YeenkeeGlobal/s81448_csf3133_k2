@@ -1,0 +1,282 @@
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #203040;
+    background-color: #f4f8f7;
+}
+
+/* Fixed Side Navigation */
+.side-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 190px;
+    height: 100vh;
+    padding: 28px 14px;
+    background-color: #164b43;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.side-nav a {
+    display: block;
+    padding: 12px 14px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.25s ease, padding-left 0.25s ease;
+}
+
+.side-nav a:hover,
+.side-nav a:focus {
+    background-color: #287a69;
+    padding-left: 21px;
+}
+
+/* Main Content */
+.page-content {
+    margin-left: 190px;
+    padding: 24px;
+}
+
+/* Banner */
+.hero {
+    position: relative;
+    min-height: 340px;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #164b43;
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+.hero-title {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    text-align: center;
+    color: white;
+    background-color: transparent;
+    text-shadow: 0 2px 7px rgba(0, 0, 0, 0.85);
+}
+
+.hero-title h1 {
+    margin: 0 0 8px;
+    font-size: clamp(2rem, 5vw, 3.3rem);
+}
+
+.hero-title p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* Section Styling */
+.section {
+    margin-top: 28px;
+    padding: 26px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.06);
+}
+
+.section h2 {
+    margin-top: 0;
+    color: #164b43;
+}
+
+/* Slideshow */
+.slideshow {
+    position: relative;
+    width: 100%;
+    max-width: 760px;
+    height: 360px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: #e4ece9;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide-caption {
+    margin: 10px 0 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Progress Bar */
+.progress-track {
+    width: 100%;
+    height: 28px;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: #dce7e3;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    border-radius: 20px;
+    background-color: #27966f;
+    transition: width 0.35s ease;
+}
+
+#progress-text {
+    font-weight: bold;
+}
+
+.full-message {
+    color: #b42318;
+    font-weight: bold;
+}
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+/* Buttons */
+button {
+    padding: 11px 20px;
+    border: 0;
+    border-radius: 7px;
+    color: white;
+    background-color: #167457;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+    background-color: #10563f;
+}
+
+button:focus-visible {
+    outline: 3px solid #f0b429;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+.secondary-button {
+    color: #203040;
+    background-color: #dce7e3;
+}
+
+.secondary-button:hover:not(:disabled) {
+    background-color: #c8d8d1;
+}
+
+/* FAQ Section */
+.faq-item {
+    margin: 12px 0;
+    border: 1px solid #d6e1dc;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 15px 18px;
+    text-align: left;
+    color: #164b43;
+    background-color: #edf5f1;
+    font-weight: bold;
+}
+
+.faq-question:hover {
+    background-color: #dcece4;
+}
+
+.faq-answer {
+    padding: 4px 18px 12px;
+    background-color: white;
+}
+
+.faq-answer p {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    padding: 24px 0 8px;
+    text-align: center;
+    color: #61716b;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+    .side-nav {
+        width: 100%;
+        height: auto;
+        position: sticky;
+        top: 0;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 8px;
+    }
+
+    .side-nav a {
+        padding: 8px 10px;
+    }
+
+    .side-nav a:hover,
+    .side-nav a:focus {
+        padding-left: 10px;
+    }
+
+    .page-content {
+        margin-left: 0;
+        padding: 14px;
+    }
+
+    .hero,
+    .hero-image {
+        min-height: 250px;
+        height: 250px;
+    }
+
+    .slideshow {
+        height: 250px;
+    }
+
+    .section {
+        padding: 18px;
+    }
+}
